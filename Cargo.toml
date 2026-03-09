@@ -20,7 +20,7 @@ runtime-tokio = ["quinn/runtime-tokio"]
 [dependencies]
 sha2 = "0.10"
 boring = "4"
-boring-sys = "4"
+boring-sys = "5"
 bytes = "1"
 foreign-types-shared = "0.3"
 lru = "0.12"
